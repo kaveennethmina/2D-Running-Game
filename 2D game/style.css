@@ -1,0 +1,24 @@
+.background{
+    background-image: url("background.png");
+    background-size: 105%;
+    overflow: hidden;
+}
+.boy{
+    height: 150px;
+    margin-top: 502px;
+    position: absolute;
+
+}
+.score{
+    font-size: 30px;
+    font-weight: bold;
+    color: red;
+    margin-top: 25px;
+    margin-left: 25px;
+    position: absolute;
+}
+.flame{
+    height: 120px;
+    margin-top: 550px;
+    position: absolute;
+}
