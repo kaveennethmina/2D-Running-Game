@@ -79,7 +79,7 @@ Through this project, I practised:
 
 ## 👨‍💻 Developer
 
-**Developed by:** YOUR NAME
+**Developed by:** KAVEEN NETHMINA
 
 ⭐ If you like this project, feel free to star the repository!
 
