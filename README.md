@@ -44,25 +44,6 @@ The game includes character animations, background movement, sound effects, and 
 - **CSS3** – Game styling and layout
 - **JavaScript** – Game logic, animations, controls, and scoring
 
-## 📂 Project Structure
-
-```text
-2D-Running-Game/
-│
-├── index.html
-├── style.css
-├── script.js
-│
-├── background.png
-├── run1.png - run8.png
-├── jump1.png - jump12.png
-├── dead1.png - dead10.png
-├── flame.gif
-│
-├── run.mp3
-├── jump.mp3
-└── dead.mp3
-```
 
 ## 🚀 How To Run
 
