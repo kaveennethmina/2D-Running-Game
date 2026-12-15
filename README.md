@@ -2,12 +2,7 @@
 
 <div align="center">
 
-![2D Game](https://img.shields.io/badge/Game-2D%20Runner-blue?style=for-the-badge)
-![HTML](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black)
-
-**An exciting 2D endless runner game built using HTML, CSS, and JavaScript!**
+![Game](game.png)
 
 </div>
 
@@ -50,7 +45,7 @@ The game includes character animations, background movement, sound effects, and 
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+   git clone https://github.com/kaveennethmina/2D-Running-Game.git
    ```
 
 2. Open the project folder.
